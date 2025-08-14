@@ -1,0 +1,1 @@
+Scanner TCP; extensions: bannières, UDP, délais adaptatifs.
